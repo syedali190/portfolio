@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  <link href="./dist/output.css" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet">
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          'brand-dark-green': '#1c3f39',
+          'brand-dark-gray': '#282626',
+          'brand-lime': '#c8f21d',
+          'brand-gray-light': '#989898',
+        },
+        fontFamily: {
+          'poppins': ['Poppins', 'sans-serif'],
+          'anton': ['Anton', 'sans-serif'],
+          'rajdhani': ['Rajdhani', 'sans-serif'],
+        }
+      }
+    }
+  }
+</script>
+</head>
+<body>
+      <!-- Header Section -->
+<header class="bg-brand-dark-green text-white sticky top-0 z-50">
+  <div class="container mx-auto px-4 lg:px-8">
+    <div class="flex justify-between items-center py-4">
+      <!-- Logo -->
+      <a href="/index.html" class="flex flex-col">
+        <!-- <img src="/assets/images/Logo.png" alt=""> -->
+        <span class="font-anton text-4xl tracking-wider hover:text-brand-lime">HUSSNAIN GRAPHICS</span>
+        <!-- <span class="font-anton text-sm text-brand-lime -mt-2"></span> -->
+      </a>
+      <!-- Desktop Navigation -->
+      <nav class="hidden lg:flex items-center space-x-8">
+        <a href="/index.html" class="font-poppins font-semibold text-lg hover:text-brand-lime transition-colors">Home</a>
+        <a href="/about.html" class="font-poppins font-semibold text-lg hover:text-brand-lime transition-colors">About</a>
+        <a href="/service.html" class="font-poppins font-semibold text-lg hover:text-brand-lime transition-colors">Services</a>
+        <a href="/portfolio.html" class="font-poppins font-semibold text-lg hover:text-brand-lime transition-colors">Portfolio</a>
+        <a href="/blog.html" class="font-poppins font-semibold text-lg hover:text-brand-lime transition-colors">Blog</a>
+        <a href="/contact.html" class="font-poppins font-semibold text-lg hover:text-brand-lime transition-colors">Contact</a>
+      </nav>
+      <!-- Mobile Menu Button (optional) -->
+      <button class="lg:hidden text-white">
+        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+      </button>
+    </div>
+  </div>
+</header>
+  <!-- Hero Section: Dark green banner with large text and decorative elements. -->
+<section id="section-hero" class="bg-brand-dark-green relative overflow-hidden">
+  <div class="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8 py-32 lg:py-40">
+    <div class="relative flex flex-col lg:flex-row items-center justify-around">
+      <!-- Headline -->
+      <h2 class="font-anton text-white text-[50px] leading-tight text-left z-5">
+       Provide Wide Range of Digital Services
+      </h2>
+
+      <!-- Decorative Stars -->
+      <!-- <img src="./assets/icons/star-2.svg" alt="Star" class="absolute top-1/4 right-4 lg:right-24 w-36 h-36 opacity-50 lg:opacity-100">
+      <img src="./assets/icons/start-1.svg" alt="Star" class="absolute bottom-1/4 right-1/8 lg:right-1/4 w-10 h-10 opacity-50 lg:opacity-100"> -->
+    </div>
+  </div>
+    <!-- Projects Section -->
+<section id="section-projects" class="bg-white py-24">
+  <div class="container mx-auto px-4 lg:px-8">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+      <!-- Project Item -->
+      <div class="group">
+        <div class="relative overflow-hidden rounded-3xl hover:animate-pulse">
+          <img src="./assets/images/UIUx-Design.png" alt="Project 1" class="w-full h-auto object-cover">
+          <div class="absolute bottom-0 left-0 right-0 bg-brand-lime rounded-t-3xl p-4 text-center">
+            <h3 class="font-rajdhani font-semibold text-brand-dark-green text-2xl">UI Ux Design</h3>
+          </div>
+        </div>
+        <p class="font-poppins text-brand-gray text-lg mt-4">Website Template Design</p>
+      </div>
+      <!-- Project Item -->
+      <div class="group">
+        <div class="relative overflow-hidden rounded-3xl hover:animate-pulse">
+          <img src="./assets/images/graphic-design.png" alt="Project 2" class="w-full h-auto object-cover">
+          <div class="absolute bottom-0 left-0 right-0 bg-brand-lime rounded-t-3xl p-4 text-center">
+            <h3 class="font-rajdhani font-semibold text-brand-dark-green text-2xl">Graphic Design</h3>
+          </div>
+        </div>
+        <p class="font-poppins text-brand-gray text-lg mt-4">UI / UX Mobile App Design</p>
+      </div>
+      <!-- Project Item -->
+      <div class="group">
+        <div class="relative overflow-hidden rounded-3xl hover:animate-pulse">
+          <img src="./assets/images/UIUx-Design.png" alt="Project 3" class="w-full h-auto object-cover">
+          <div class="absolute bottom-0 left-0 right-0 bg-brand-lime rounded-t-3xl p-4 text-center">
+            <h3 class="font-rajdhani font-semibold text-brand-dark-green text-2xl">Programming</h3>
+          </div>
+        </div>
+        <p class="font-poppins text-brand-gray text-lg mt-4">Website Template Design</p>
+      </div>
+      <!-- Project Item -->
+      <div class="group">
+        <div class="relative overflow-hidden rounded-3xl hover:animate-pulse">
+          <img src="./assets/images/graphic-design.png" alt="Project 4" class="w-full h-auto object-cover">
+          <div class="absolute bottom-0 left-0 right-0 bg-brand-lime rounded-t-3xl p-4 text-center">
+            <h3 class="font-rajdhani font-semibold text-brand-dark-green text-2xl">Graphic Design</h3>
+          </div>
+        </div>
+        <p class="font-poppins text-brand-gray text-lg mt-4">HandCraft With Palm fan</p>
+      </div>
+    </div>
+  </div>
+</section>
+    <!-- Projects Section -->
+<section id="section-projects" class="bg-white py-24">
+  <div class="container mx-auto px-4 lg:px-8">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+      <!-- Project Item -->
+      <div class="group">
+        <div class="relative overflow-hidden rounded-3xl hover:animate-pulse">
+          <img src="./assets/images/UIUx-Design.png" alt="Project 1" class="w-full h-auto object-cover">
+          <div class="absolute bottom-0 left-0 right-0 bg-brand-lime rounded-t-3xl p-4 text-center">
+            <h3 class="font-rajdhani font-semibold text-brand-dark-green text-2xl">UI Ux Design</h3>
+          </div>
+        </div>
+        <p class="font-poppins text-brand-gray text-lg mt-4">Website Template Design</p>
+      </div>
+      <!-- Project Item -->
+      <div class="group">
+        <div class="relative overflow-hidden rounded-3xl hover:animate-pulse">
+          <img src="./assets/images/graphic-design.png" alt="Project 2" class="w-full h-auto object-cover">
+          <div class="absolute bottom-0 left-0 right-0 bg-brand-lime rounded-t-3xl p-4 text-center">
+            <h3 class="font-rajdhani font-semibold text-brand-dark-green text-2xl">Graphic Design</h3>
+          </div>
+        </div>
+        <p class="font-poppins text-brand-gray text-lg mt-4">UI / UX Mobile App Design</p>
+      </div>
+      <!-- Project Item -->
+      <div class="group">
+        <div class="relative overflow-hidden rounded-3xl hover:animate-pulse">
+          <img src="./assets/images/UIUx-Design.png" alt="Project 3" class="w-full h-auto object-cover">
+          <div class="absolute bottom-0 left-0 right-0 bg-brand-lime rounded-t-3xl p-4 text-center">
+            <h3 class="font-rajdhani font-semibold text-brand-dark-green text-2xl">Programming</h3>
+          </div>
+        </div>
+        <p class="font-poppins text-brand-gray text-lg mt-4">Website Template Design</p>
+      </div>
+      <!-- Project Item -->
+      <div class="group">
+        <div class="relative overflow-hidden rounded-3xl hover:animate-pulse">
+          <img src="./assets/images/graphic-design.png" alt="Project 4" class="w-full h-auto object-cover">
+          <div class="absolute bottom-0 left-0 right-0 bg-brand-lime rounded-t-3xl p-4 text-center">
+            <h3 class="font-rajdhani font-semibold text-brand-dark-green text-2xl">Graphic Design</h3>
+          </div>
+        </div>
+        <p class="font-poppins text-brand-gray text-lg mt-4">HandCraft With Palm fan</p>
+      </div>
+    </div>
+  </div>
+</section>
+  <!-- Hero Section: Dark white banner. -->
+<section id="section-hero" class="bg-white relative overflow-hidden">
+  <div class="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-20">
+    <div class="relative flex flex-col lg:flex-row items-center justify-around">
+    </div>
+  </div>
+
+  <!-- Footer Section -->
+<footer class="bg-brand-dark py-10 text-white">
+  <div class="container mx-auto px-4 lg:px-8">
+    <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+      <p class="font-rajdhani font-semibold text-xl text-center md:text-left">Copyright © 2025 Hussnain Graphics All rights reserved.</p>
+      <nav class="flex flex-wrap justify-center items-center gap-x-6 gap-y-2 font-rajdhani font-semibold text-xl">
+        <a href="/about.html" class="hover:text-brand-lime transition">About</a>
+        <a href="/about.html" class="hover:text-brand-lime transition">Privacy</a>
+        <a href="/about.html" class="hover:text-brand-lime transition">Terms</a>
+        <a href="/service.html" class="hover:text-brand-lime transition">Service</a>
+        <a href="/contact.html" class="hover:text-brand-lime transition">Contact</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+  <script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        'brand-dark-green': '#1c3f39',
+        'brand-lime': '#c8f21d',
+        'brand-gray': '#434343',
+        'brand-dark': '#282626',
+      },
+      fontFamily: {
+        'poppins': ['Poppins', 'sans-serif'],
+        'anton': ['Anton', 'sans-serif'],
+        'rajdhani': ['Rajdhani', 'sans-serif'],
+      },
+      borderRadius: {
+        '4xl': '2rem',
+        '5xl': '2.5rem',
+      }
+    }
+  }
+}
+  </script>
+</body>
+</html>

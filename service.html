@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services</title>
+  <link href="./dist/output.css" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet">
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          'brand-dark-green': '#1c3f39',
+          'brand-dark-gray': '#282626',
+          'brand-lime': '#c8f21d',
+          'brand-gray-light': '#989898',
+        },
+        fontFamily: {
+          'poppins': ['Poppins', 'sans-serif'],
+          'anton': ['Anton', 'sans-serif'],
+          'rajdhani': ['Rajdhani', 'sans-serif'],
+        }
+      }
+    }
+  }
+</script>
+</head>
+<body>
+      <!-- Header Section -->
+<header class="bg-brand-dark-green text-white sticky top-0 z-50">
+  <div class="container mx-auto px-4 lg:px-8">
+    <div class="flex justify-between items-center py-4">
+      <!-- Logo -->
+      <a href="/index.html" class="flex flex-col">
+        <!-- <img src="/assets/images/Logo.png" alt=""> -->
+        <span class="font-anton text-4xl tracking-wider hover:text-brand-lime">HUSSNAIN GRAPHICS</span>
+        <!-- <span class="font-anton text-sm text-brand-lime -mt-2"></span> -->
+      </a>
+      <!-- Desktop Navigation -->
+      <nav class="hidden lg:flex items-center space-x-8">
+        <a href="/index.html" class="font-poppins font-semibold text-lg hover:text-brand-lime transition-colors">Home</a>
+        <a href="/about.html" class="font-poppins font-semibold text-lg hover:text-brand-lime transition-colors">About</a>
+        <a href="/service.html" class="font-poppins font-semibold text-lg hover:text-brand-lime transition-colors">Services</a>
+        <a href="/portfolio.html" class="font-poppins font-semibold text-lg hover:text-brand-lime transition-colors">Portfolio</a>
+        <a href="/blog.html" class="font-poppins font-semibold text-lg hover:text-brand-lime transition-colors">Blog</a>
+        <a href="/contact.html" class="font-poppins font-semibold text-lg hover:text-brand-lime transition-colors">Contact</a>
+      </nav>
+      <!-- Mobile Menu Button (optional) -->
+      <button class="lg:hidden text-white">
+        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+      </button>
+    </div>
+  </div>
+</header>
+  <!-- Hero Section: Dark green banner with large text and decorative elements. -->
+<section id="section-hero" class="bg-brand-dark-green relative overflow-hidden">
+  <div class="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8 py-32 lg:py-40">
+    <div class="relative flex flex-col lg:flex-row items-center justify-around">
+      <!-- Decorative Arrow -->
+      <img src="./assets/icons/down-arrow.svg" alt="Decorative Arrow" class="hidden lg:block h-30 w-auto absolute left-10 top-1/2 -translate-y-1/2">
+      
+      <!-- Headline -->
+      <h2 class="font-anton text-white text-[50px] leading-tight text-left z-5">
+        Provide Wide Range of <br> Digital Services
+      </h2>
+
+      <!-- Decorative Stars -->
+      <!-- <img src="./assets/icons/star-2.svg" alt="Star" class="absolute top-1/4 right-4 lg:right-24 w-36 h-36 opacity-50 lg:opacity-100">
+      <img src="./assets/icons/start-1.svg" alt="Star" class="absolute bottom-1/4 right-1/8 lg:right-1/4 w-10 h-10 opacity-50 lg:opacity-100"> -->
+    </div>
+  </div>
+  <!-- Services Section -->
+<section id="section-services" class="bg-white py-24">
+  <div class="container mx-auto px-4 lg:px-8 text-center">
+    <!-- <div class="flex items-center justify-center space-x-2 mb-6">
+      <h2 class="font-poppins font-medium text-3xl">My <span class="font-bold text-brand-lime">Service</span></h2>
+    </div>
+    <p class="font-rajdhani font-semibold text-5xl lg:text-7xl max-w-4xl mx-auto mb-20">Provide Wide Range of Digital Services</p> -->
+    
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 text-left mb-8">
+      <!-- Service Card 1 -->
+      <div class="border-2 border-black rounded-3xl p-8 flex flex-col hover:bg-brand-lime">
+        <img src="./assets/icons/web-development.png" alt="Web Development Icon" class="w-24 h-24 mb-6">
+        <h3 class="font-rajdhani font-bold text-3xl mb-3">Web Development</h3>
+        <p class="font-poppins text-brand-gray text-lg mb-auto">Transforming ideas into seamless, responsive, and user-focused web experiences.</p>
+        <div class="w-20 h-20 bg-brand-dark-green rounded-full flex items-center justify-center font-rajdhani font-bold text-3xl text-white mt-8">01</div>
+      </div>
+      <!-- Service Card 2 -->
+      <div class="border-2 border-black rounded-3xl p-8 flex flex-col hover:bg-brand-lime">
+        <img src="./assets/icons/ui-ux.png" alt="UI/UX Design Icon" class="w-24 h-24 mb-6">
+        <h3 class="font-rajdhani font-bold text-3xl mb-3">UI / UX DESIGN</h3>
+        <p class="font-poppins text-brand-gray text-lg mb-auto">UI/UX design is the art and strategy of crafting digital experiences that are both visually.</p>
+        <div class="w-20 h-20 bg-brand-dark-green rounded-full flex items-center justify-center font-rajdhani font-bold text-3xl text-white mt-8">02</div>
+      </div>
+      <!-- Service Card 3 -->
+      <div class="border-2 border-black rounded-3xl p-8 flex flex-col hover:bg-brand-lime">
+        <img src="./assets/icons/woo-commerce.png" alt="Woo-commerce Icon" class="w-24 h-24 mb-6">
+        <h3 class="font-rajdhani font-bold text-3xl mb-3">Woo-commerce Sites</h3>
+        <p class="font-poppins text-brand-gray text-lg mb-auto">WooCommerce sites are customizable online stores built on WordPress.</p>
+        <div class="w-20 h-20 bg-brand-dark-green rounded-full flex items-center justify-center font-rajdhani font-bold text-3xl text-white mt-8">03</div>
+      </div>
+      <!-- Service Card 4 -->
+      <div class="border-2 border-black rounded-3xl p-8 flex flex-col hover:bg-brand-lime">
+        <img src="./assets/icons/wordpress.png" alt="Wordpress Icon" class="w-24 h-24 mb-6">
+        <h3 class="font-rajdhani font-bold text-3xl mb-3">Wordpress Website</h3>
+        <p class="font-poppins text-brand-gray text-lg mb-auto">A WordPress website is a flexible, user-friendly platform for building any type of site.</p>
+        <div class="w-20 h-20 bg-brand-dark-green rounded-full flex items-center justify-center font-rajdhani font-bold text-3xl text-white mt-8">04</div>
+      </div>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 text-left">
+      <!-- Service Card 5 -->
+      <div class="border-2 border-black rounded-3xl p-8 flex flex-col hover:bg-brand-lime">
+        <img src="./assets/icons/web-design.png" alt="Web Design Icon" class="w-24 h-24 mb-6">
+        <h3 class="font-rajdhani font-bold text-3xl mb-3">Web Design</h3>
+        <p class="font-poppins text-brand-gray text-lg mb-auto">Web design is the process of creating visually appealing, user-friendly website.</p>
+        <div class="w-20 h-20 bg-brand-dark-green rounded-full flex items-center justify-center font-rajdhani font-bold text-3xl text-white mt-8">05</div>
+      </div>
+      <!-- Service Card 6 -->
+      <div class="border-2 border-black rounded-3xl p-8 flex flex-col hover:bg-brand-lime">
+        <img src="./assets/icons/3D-Designing.png" alt="3D Designing Icon" class="w-24 h-24 mb-6">
+        <h3 class="font-rajdhani font-bold text-3xl mb-3">3D Designing</h3>
+        <p class="font-poppins text-brand-gray text-lg mb-auto">3D designing is the creation of realistic digital models and visuals.</p>
+        <div class="w-20 h-20 bg-brand-dark-green rounded-full flex items-center justify-center font-rajdhani font-bold text-3xl text-white mt-8">06</div>
+      </div>
+      <!-- Service Card 7 -->
+      <div class="border-2 border-black rounded-3xl p-8 flex flex-col hover:bg-brand-lime">
+        <img src="./assets/icons/app.png" alt="App Designing Icon" class="w-24 h-24 mb-6">
+        <h3 class="font-rajdhani font-bold text-3xl mb-3">App Designing</h3>
+        <p class="font-poppins text-brand-gray text-lg mb-auto">App designing is the process of creating intuitive, visually appealing interfaces.</p>
+        <div class="w-20 h-20 bg-brand-dark-green rounded-full flex items-center justify-center font-rajdhani font-bold text-3xl text-white mt-8">07</div>
+      </div>
+      <!-- Service Card 8 -->
+      <div class="border-2 border-black rounded-3xl p-8 flex flex-col hover:bg-brand-lime">
+        <img src="./assets/icons/marketing.png" alt="Marketing Icon" class="w-24 h-24 mb-6">
+        <h3 class="font-rajdhani font-bold text-3xl mb-3">Marketing</h3>
+        <p class="font-poppins text-brand-gray text-lg mb-auto">Marketing is the strategy of promoting products or services to attract and engage.</p>
+        <div class="w-20 h-20 bg-brand-dark-green rounded-full flex items-center justify-center font-rajdhani font-bold text-3xl text-white mt-8">08</div>
+      </div>
+    </div>
+  </div>
+</section>
+  <!-- CTA Video Section -->
+<section id="section-cta" class="py-24">
+  <div class="container mx-auto px-4 lg:px-8">
+    <div class="relative rounded-5xl overflow-hidden h-[600px] flex items-center justify-center bg-cover bg-center hover:animate-pulse" style="background-image: url('./assets/images/banner.jpg')">
+      <div class="absolute inset-0 bg-gradient-to-tr from-brand-lime/80 to-gray-500/50"></div>
+      <button class="relative w-52 h-52 bg-brand-lime rounded-full flex items-center justify-center text-black border-2 border-black hover:scale-110 transition-transform">
+        <span class="font-poppins font-semibold text-5xl">Play</span>
+      </button>
+    </div>
+  </div>
+</section>
+  <!-- Stats Section -->
+<section id="section-stats" class="bg-white py-24">
+  <div class="container mx-auto px-4 lg:px-8">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+      <div class="border-2 border-brand-lime rounded-3xl p-8 text-center">
+        <p class="font-poppins font-bold text-5xl text-black">100+</p>
+        <p class="font-poppins text-xl text-black mt-2">Project Complete</p>
+      </div>
+      <div class="border-2 border-brand-lime rounded-3xl p-8 text-center">
+        <p class="font-poppins font-bold text-5xl text-black">70+</p>
+        <p class="font-poppins text-xl text-black mt-2">Happy Clients</p>
+      </div>
+      <div class="border-2 border-brand-lime rounded-3xl p-8 text-center">
+        <p class="font-poppins font-bold text-5xl text-black">80%</p>
+        <p class="font-poppins text-xl text-black mt-2">Success Rate</p>
+      </div>
+      <div class="border-2 border-brand-lime rounded-3xl p-8 text-center">
+        <p class="font-poppins font-bold text-5xl text-black">4+</p>
+        <p class="font-poppins text-xl text-black mt-2">Years Experience</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- Clients Testimonials Section -->
+<section id="section-clients" class="relative py-24 bg-cover bg-center" style="background-image: url('./assets/images/testimonial-bg.png');">
+  <div class="absolute inset-0 bg-brand-dark-green/80"></div>
+  <div class="relative container mx-auto px-4 lg:px-8">
+    <div class="flex items-center space-x-2 mb-6">
+      <h2 class="font-poppins font-medium text-3xl text-white">What Clients <span class="font-bold text-brand-lime">Says</span></h2>
+    </div>
+    <div class="flex justify-between items-end mb-16">
+      <p class="font-rajdhani font-semibold text-5xl lg:text-6xl max-w-4xl text-white">Let's Look Our Customer’s Testimonials</p>
+      <div class="hidden md:flex items-center space-x-4">
+        <button class="w-12 h-12 border-2 border-white rounded-full flex items-center justify-center text-white hover:bg-white hover:text-black transition">←</button>
+        <button class="w-12 h-12 border-2 border-white rounded-full flex items-center justify-center text-white hover:bg-white hover:text-black transition">→</button>
+      </div>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <!-- Testimonial Card 1 -->
+      <div class="border-4 border-white rounded-3xl p-8 text-white">
+        <p class="font-poppins font-medium text-2xl mb-4">Average 5.0 rating</p>
+        <div class="flex space-x-1 mb-8">
+          <span class="text-3xl text-white">★</span><span class="text-3xl text-white">★</span><span class="text-3xl text-white">★</span><span class="text-3xl text-white">★</span><span class="text-3xl text-white">★</span>
+        </div>
+        <p class="font-poppins text-lg  mb-8">Pellentesque sodales convallis dui, in faucibus mauris accumsan Phasellus diam imperdiet fermentum.</p>
+        <div class="flex items-center space-x-4 mt-auto">
+          <img src="./assets/images/client-1.png" alt="Lynn Boyd" class="w-20 h-20 rounded-full object-cover">
+          <div>
+            <h4 class="font-poppins font-bold text-2xl">Lynn Boyd</h4>
+            <p class="font-poppins font-medium text-xl">CEO - ABC Inc</p>
+          </div>
+        </div>
+      </div>
+      <!-- Testimonial Card 2 -->
+      <div class="bg-white rounded-3xl p-8 text-brand-dark-green">
+        <p class="font-poppins font-medium text-2xl mb-4">Average 5.0 rating</p>
+        <div class="flex space-x-1 mb-8">
+          <span class="text-3xl text-brand-dark-green">★</span><span class="text-3xl text-brand-dark-green">★</span><span class="text-3xl text-brand-dark-green">★</span><span class="text-3xl text-brand-dark-green">★</span><span class="text-3xl text-brand-dark-green">★</span>
+        </div>
+        <p class="font-poppins text-lg mb-8">Pellentesque sodales convallis dui, in faucibus mauris accumsan Phasellus diam imperdiet fermentum.</p>
+        <div class="flex items-center space-x-4 mt-auto">
+          <img src="./assets/images/client-2.png" alt="David Gerdes" class="w-20 h-20 rounded-full object-cover">
+          <div>
+            <h4 class="font-poppins font-bold text-2xl">David Gerdes</h4>
+            <p class="font-poppins font-medium text-xl">CEO - ABC Inc</p>
+          </div>
+        </div>
+      </div>
+      <!-- Testimonial Card 3 -->
+      <div class="border-4 border-white rounded-3xl p-8 text-white">
+        <p class="font-poppins font-medium text-2xl mb-4">Average 4.8 rating</p>
+        <div class="flex space-x-1 mb-8">
+          <span class="text-3xl text-white">★</span><span class="text-3xl text-white">★</span><span class="text-3xl text-white">★</span><span class="text-3xl text-white">★</span><span class="text-3xl text-gray-400">★</span>
+        </div>
+        <p class="font-poppins text-lg mb-8">Pellentesque sodales convallis dui, in faucibus mauris accumsan Phasellus diam imperdiet fermentum.</p>
+        <div class="flex items-center space-x-4 mt-auto">
+          <img src="./assets/images/client-3.png" alt="John Smith" class="w-20 h-20 rounded-full object-cover">
+          <div>
+            <h4 class="font-poppins font-bold text-2xl">John Smith</h4>
+            <p class="font-poppins font-medium text-xl">CEO - ABC Inc</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="flex justify-center items-center space-x-4 mt-16 font-rajdhani font-semibold text-5xl text-white">
+      <span>1</span>
+      <span class="opacity-50">2</span>
+      <span class="opacity-50">3</span>
+      <span class="opacity-50">4</span>
+    </div>
+  </div>
+</section>
+  <!-- Hero Section: Dark white banner. -->
+<section id="section-hero" class="bg-white relative overflow-hidden">
+  <div class="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-20">
+    <div class="relative flex flex-col lg:flex-row items-center justify-around">
+    </div>
+  </div>
+
+  <!-- Footer Section -->
+<footer class="bg-brand-dark py-10 text-white">
+  <div class="container mx-auto px-4 lg:px-8">
+    <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+      <p class="font-rajdhani font-semibold text-xl text-center md:text-left">Copyright © 2025 Hussnain Graphics All rights reserved.</p>
+      <nav class="flex flex-wrap justify-center items-center gap-x-6 gap-y-2 font-rajdhani font-semibold text-xl">
+        <a href="/about.html" class="hover:text-brand-lime transition">About</a>
+        <a href="/about.html" class="hover:text-brand-lime transition">Privacy</a>
+        <a href="/about.html" class="hover:text-brand-lime transition">Terms</a>
+        <a href="/service.html" class="hover:text-brand-lime transition">Service</a>
+        <a href="/contact.html" class="hover:text-brand-lime transition">Contact</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+  <script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        'brand-dark-green': '#1c3f39',
+        'brand-lime': '#c8f21d',
+        'brand-gray': '#434343',
+        'brand-dark': '#282626',
+      },
+      fontFamily: {
+        'poppins': ['Poppins', 'sans-serif'],
+        'anton': ['Anton', 'sans-serif'],
+        'rajdhani': ['Rajdhani', 'sans-serif'],
+      },
+      borderRadius: {
+        '4xl': '2rem',
+        '5xl': '2.5rem',
+      }
+    }
+  }
+}
+  </script>
+</body>
+</html>

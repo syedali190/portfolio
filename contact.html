@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us</title>
+  <link href="./dist/output.css" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet">
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          'brand-dark-green': '#1c3f39',
+          'brand-dark-gray': '#282626',
+          'brand-lime': '#c8f21d',
+          'brand-gray-light': '#989898',
+        },
+        fontFamily: {
+          'poppins': ['Poppins', 'sans-serif'],
+          'anton': ['Anton', 'sans-serif'],
+          'rajdhani': ['Rajdhani', 'sans-serif'],
+        }
+      }
+    }
+  }
+</script>
+</head>
+<body>
+      <!-- Header Section -->
+<header class="bg-brand-dark-green text-white sticky top-0 z-50">
+  <div class="container mx-auto px-4 lg:px-8">
+    <div class="flex justify-between items-center py-4">
+      <!-- Logo -->
+      <a href="/index.html" class="flex flex-col">
+        <!-- <img src="/assets/images/Logo.png" alt=""> -->
+        <span class="font-anton text-4xl tracking-wider hover:text-brand-lime">HUSSNAIN GRAPHICS</span>
+        <!-- <span class="font-anton text-sm text-brand-lime -mt-2"></span> -->
+      </a>
+      <!-- Desktop Navigation -->
+      <nav class="hidden lg:flex items-center space-x-8">
+        <a href="/index.html" class="font-poppins font-semibold text-lg hover:text-brand-lime transition-colors">Home</a>
+        <a href="/about.html" class="font-poppins font-semibold text-lg hover:text-brand-lime transition-colors">About</a>
+        <a href="/service.html" class="font-poppins font-semibold text-lg hover:text-brand-lime transition-colors">Services</a>
+        <a href="/portfolio.html" class="font-poppins font-semibold text-lg hover:text-brand-lime transition-colors">Portfolio</a>
+        <a href="/blog.html" class="font-poppins font-semibold text-lg hover:text-brand-lime transition-colors">Blog</a>
+        <a href="/contact.html" class="font-poppins font-semibold text-lg hover:text-brand-lime transition-colors">Contact</a>
+      </nav>
+      <!-- Mobile Menu Button (optional) -->
+      <button class="lg:hidden text-white">
+        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+      </button>
+    </div>
+  </div>
+</header>
+  <!-- Hero Section: Dark green banner with large text and decorative elements. -->
+<section id="section-hero" class="bg-brand-dark-green relative overflow-hidden">
+  <div class="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8 py-32 lg:py-40">
+    <div class="relative flex flex-col lg:flex-row items-center justify-around">
+      <!-- Decorative Arrow -->
+      <img src="./assets/icons/down-arrow.svg" alt="Decorative Arrow" class="hidden lg:block h-30 w-auto absolute left-20 top-1/2 -translate-y-1/2">
+      
+      <!-- Headline -->
+      <h2 class="font-anton text-white text-[50px] leading-tight text-left">
+        Please use Contact Form<br>In Bellow
+      </h2>
+
+      <!-- Decorative Stars -->
+      <img src="./assets/icons/star-2.svg" alt="Star" class="absolute top-1/2 right-8 lg:right-24 w-36 h-36 opacity-50 lg:opacity-100">
+      <img src="./assets/icons/start-1.svg" alt="Star" class="absolute bottom-1/4 right-1/2 lg:right-1/4 w-10 h-10 opacity-50 lg:opacity-100">
+    </div>
+  </div>
+</section>
+  <!-- Info Cards Section: 4-column grid with contact details. -->
+<section id="section-info-cards" class="bg-white py-24">
+  <div class="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+      <!-- Card 1: Phone Number -->
+      <div class="border-[3px] border-brand-lime rounded-[29px] p-8 flex flex-col items-center">
+        <img src="./assets/icons/phone.svg" alt="Phone Icon" class="w-[100px] h-[100px] mb-6">
+        <h3 class="font-poppins font-bold text-[25px] text-black leading-tight">Phone Number</h3>
+        <p class="font-poppins text-[16px] text-black mt-2">+92304 6471 909</p>
+      </div>
+      <!-- Card 2: Email Address -->
+      <div class="border-[3px] border-brand-lime rounded-[29px] p-8 flex flex-col items-center">
+        <img src="./assets/icons/email.svg" alt="Email Icon" class="w-[100px] h-[100px] mb-6">
+        <h3 class="font-poppins font-bold text-[25px] text-black leading-tight">Email Address</h3>
+        <p class="font-poppins text-[16px] text-black mt-2 break-all">Info@syedali121921.com</p>
+      </div>
+      <!-- Card 3: Office Address -->
+      <div class="border-[3px] border-brand-lime rounded-[29px] p-8 flex flex-col items-center">
+        <img src="./assets/icons/location.svg" alt="Location Icon" class="w-[100px] h-[100px] mb-6">
+        <h3 class="font-poppins font-bold text-[25px] text-black leading-tight">Office Address</h3>
+        <p class="font-poppins text-[16px] text-black mt-2">Sahiwal, Punjab, Pakistan</p>
+      </div>
+      <!-- Card 4: Working Hours -->
+      <div class="border-[3px] border-brand-lime rounded-[29px] p-8 flex flex-col items-center text-center">
+        <img src="./assets/icons/clock-1.svg" alt="Clock Icon" class="w-[100px] h-[100px] mb-6 ">
+        <h3 class="font-poppins font-bold text-[25px] text-black leading-tight">Working Hours</h3>
+        <p class="font-poppins text-[16px] text-black mt-2">08 AM - 9 PM</p>
+      </div>
+    </div>
+  </div>
+</section>
+  <!-- Form Section: Contact form with various input fields. -->
+<section id="section-form" class="bg-white pt-12 pb-24">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+    <h2 class="text-center font-rajdhani font-bold text-[64px] text-black mb-20">Get In Touch</h2>
+    <form action="#" method="POST" class="space-y-16">
+      <!-- Name Input -->
+      <div>
+        <input type="text" name="name" id="name" placeholder="What's Your Name ?" class="w-full border-b border-brand-gray-light bg-transparent text-black text-[30px] font-poppins pb-4 placeholder:text-black focus:outline-none focus:border-brand-dark-green">
+      </div>
+      <!-- Email Input -->
+      <div>
+        <input type="email" name="email" id="email" placeholder="What's Your Email Address ?" class="w-full border-b border-brand-gray-light bg-transparent text-black text-[30px] font-poppins pb-4 placeholder:text-black focus:outline-none focus:border-brand-dark-green">
+      </div>
+      <!-- Phone Input -->
+      <div>
+        <input type="tel" name="phone" id="phone" placeholder="What's Your Phone Number ?" class="w-full border-b border-brand-gray-light bg-transparent text-black text-[30px] font-poppins pb-4 placeholder:text-black focus:outline-none focus:border-brand-dark-green">
+      </div>
+      <!-- Services Checkboxes -->
+      <div class="space-y-6">
+        <p class="font-poppins text-[30px] text-black">What type of Services you are looking for ?</p>
+        <div class="flex flex-wrap items-center gap-x-12 gap-y-4">
+          <div class="flex items-center"><input id="web-design" name="service" type="checkbox" class="h-7 w-7 border border-black rounded-none text-brand-dark-green focus:ring-brand-dark-green"><label for="web-design" class="ml-4 font-poppins text-[20px] text-black">Web Design</label></div>
+          <div class="flex items-center"><input id="web-dev" name="service" type="checkbox" class="h-7 w-7 border border-black rounded-none text-brand-dark-green focus:ring-brand-dark-green"><label for="web-dev" class="ml-4 font-poppins text-[20px] text-black">Web Development</label></div>
+          <div class="flex items-center"><input id="branding" name="service" type="checkbox" class="h-7 w-7 border border-black rounded-none text-brand-dark-green focus:ring-brand-dark-green"><label for="branding" class="ml-4 font-poppins text-[20px] text-black">Branding</label></div>
+          <div class="flex items-center"><input id="ui-ux" name="service" type="checkbox" class="h-7 w-7 border border-black rounded-none text-brand-dark-green focus:ring-brand-dark-green"><label for="ui-ux" class="ml-4 font-poppins text-[20px] text-black">UI / UX</label></div>
+          <div class="flex items-center"><input id="others" name="service" type="checkbox" class="h-7 w-7 border border-black rounded-none text-brand-dark-green focus:ring-brand-dark-green"><label for="others" class="ml-4 font-poppins text-[20px] text-black">Others</label></div>
+        </div>
+      </div>
+      <!-- Project Details Input -->
+      <div>
+        <input type="text" name="project" id="project" placeholder="Tell Me About your Project ?" class="w-full border-b border-brand-gray-light bg-transparent text-black text-[30px] font-poppins pb-4 placeholder:text-black focus:outline-none focus:border-brand-dark-green">
+      </div>
+      <!-- Submit Button -->
+      <div class="text-center pt-8">
+        <button type="submit" class="bg-brand-dark-green text-white font-poppins font-bold text-[20px] px-10 py-3 rounded-[5px] hover:opacity-90 transition-opacity">
+          Submit Message
+        </button>
+      </div>
+    </form>
+  </div>
+</section>
+  <!-- Footer Section -->
+<footer class="bg-brand-dark py-10 text-white">
+  <div class="container mx-auto px-4 lg:px-8">
+    <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+      <p class="font-rajdhani font-semibold text-xl text-center md:text-left">Copyright © 2025 Hussnain Graphics All rights reserved.</p>
+      <nav class="flex flex-wrap justify-center items-center gap-x-6 gap-y-2 font-rajdhani font-semibold text-xl">
+        <a href="/about.html" class="hover:text-brand-lime transition">About</a>
+        <a href="/about.html" class="hover:text-brand-lime transition">Privacy</a>
+        <a href="/about.html" class="hover:text-brand-lime transition">Terms</a>
+        <a href="/service.html" class="hover:text-brand-lime transition">Service</a>
+        <a href="/contact.html" class="hover:text-brand-lime transition">Contact</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+  <script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        'brand-dark-green': '#1c3f39',
+        'brand-lime': '#c8f21d',
+        'brand-gray': '#434343',
+        'brand-dark': '#282626',
+      },
+      fontFamily: {
+        'poppins': ['Poppins', 'sans-serif'],
+        'anton': ['Anton', 'sans-serif'],
+        'rajdhani': ['Rajdhani', 'sans-serif'],
+      },
+      borderRadius: {
+        '4xl': '2rem',
+        '5xl': '2.5rem',
+      }
+    }
+  }
+}
+  </script>
+</body>
+</html>
